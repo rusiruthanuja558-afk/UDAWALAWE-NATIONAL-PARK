@@ -1,0 +1,6 @@
+{
+  "name": "Udawalawe National Park — The Kingdom of Wild Elephants",
+  "description": "Immersive cinematic 3D wildlife documentary experience for Udawalawe National Park, Sri Lanka. Designed & Developed by Rixora Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", "Noto Sans Sinhala", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Sinhala", system-ui, -apple-system, sans-serif;
+  --color-forest: #071B13;
+  --color-jungle: #07100C;
+  --color-emerald-deep: #164B35;
+  --color-olive: #82966A;
+  --color-gold: #D9B56B;
+  --color-soft-white: #F5F5EF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #071B13;
+    color: #F5F5EF;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #071B13;
+    color: #F5F5EF;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.glass-surface {
+  background: rgba(7, 27, 19, 0.68);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Safe translucent surface for HUD over active WebGL canvas (no backdrop-filter stall) */
+.webgl-hud-surface {
+  background: rgba(7, 16, 12, 0.90);
+  border: 1px solid rgba(217, 181, 107, 0.24);
+}
+
+/* Custom Leaflet dark luxury overrides */
+.leaflet-container {
+  background: #07100C !important;
+  font-family: var(--font-sans) !important;
+}
+
+.udawalawe-night-tiles .leaflet-tile-pane {
+  filter: invert(92%) hue-rotate(155deg) brightness(0.85) contrast(1.06) saturate(0.75);
+}
+
+.leaflet-control-attribution {
+  background: rgba(7, 16, 12, 0.8) !important;
+  color: rgba(245, 245, 239, 0.55) !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #D9B56B !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
